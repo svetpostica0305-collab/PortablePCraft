@@ -1,0 +1,12 @@
+COMPILAZIONE
+A) Senza installare nulla: carica il contenuto di questa cartella in un repository GitHub
+   (compresa la cartella .github). Scheda Actions -> build -> scarica il file PortablePCraft.
+B) Sul PC: JDK 11 + Gradle 7.0.2, poi "gradle build". Il jar e' in build/libs (usa quello senza "-dev").
+   Il jar compilato e' destinato a Java 8.
+INSTALLAZIONE: Fabric Loader 1.16.5 + Fabric API 1.16.5 + jar nella cartella mods (anche sul server).
+
+USO
+PC fisso: clic destro. Portatile: clic destro apre, Maiusc+clic destro su un blocco lo appoggia.
+Telefono: clic destro. Chiavetta: basta averla nell'inventario, compare in Esplora file.
+Desktop remoto: sul dispositivo di destinazione attiva l'accesso in Impostazioni.
+Comandi (operatori): /pcraft dai|cartella|formatta|lettera

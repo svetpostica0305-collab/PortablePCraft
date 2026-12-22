@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "portablepcraft:block/pc",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "portablepcraft:block/pc",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "portablepcraft:block/pc",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "portablepcraft:block/pc",
+   "y": 270
+  }
+ }
+}

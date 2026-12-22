@@ -1,0 +1,20 @@
+{
+ "variants": {
+  "facing=north": {
+   "model": "portablepcraft:block/laptop",
+   "y": 0
+  },
+  "facing=east": {
+   "model": "portablepcraft:block/laptop",
+   "y": 90
+  },
+  "facing=south": {
+   "model": "portablepcraft:block/laptop",
+   "y": 180
+  },
+  "facing=west": {
+   "model": "portablepcraft:block/laptop",
+   "y": 270
+  }
+ }
+}

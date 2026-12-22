@@ -1,0 +1,14 @@
+plugins { id 'fabric-loom' version '0.8-SNAPSHOT' }
+version = '1.0.0'
+group = 'it.portablepcraft'
+archivesBaseName = 'PortablePCraft'
+dependencies {
+    minecraft 'com.mojang:minecraft:1.16.5'
+    mappings 'net.fabricmc:yarn:1.16.5+build.10:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.14.25'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.42.0+1.16'
+}
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    if (JavaVersion.current().isJava9Compatible()) options.release = 8
+}

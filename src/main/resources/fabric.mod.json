@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"portablepcraft","version":"1.0.0","name":"PortablePCraft",
+"description":"Un sistema operativo virtuale portatile","environment":"*",
+"entrypoints":{"main":["it.portablepcraft.Pcraft"],"client":["it.portablepcraft.client.PcraftClient"]},
+"depends":{"fabricloader":">=0.11.0","fabric":"*","minecraft":"1.16.5","java":">=8"}}
