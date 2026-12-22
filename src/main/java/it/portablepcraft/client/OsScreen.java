@@ -173,7 +173,7 @@ public class OsScreen extends Screen {
             case "terminal":
                 field = input(y + h - 34, "", 60);
                 setInitialFocus(field);
-                field.setSelected(true);
+                if (!field.isFocused()) field.changeFocus(true);
                 break;
             case "calc": {
                 String keys = "789/456*123-C0=+.";
@@ -256,7 +256,7 @@ public class OsScreen extends Screen {
     }
 
     @Override public boolean mouseClicked(double mx, double my, int button) {
-        if (field != null) field.setSelected(false);
+        if (field != null && field.isFocused()) field.changeFocus(true);
         setFocused(null);
         if (super.mouseClicked(mx, my, button)) return true;
         if ((app.equals("files") || app.equals("trash")) && mx >= x && mx < x + w && my >= listTop && my < y + h - 20) {
